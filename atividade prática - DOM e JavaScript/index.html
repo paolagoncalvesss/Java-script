@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Destino</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fce4ec;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .caixa {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #d48aa3;
+        }
+
+        h1 {
+            color: #c2185b;
+        }
+
+        input {
+            padding: 10px;
+            width: 220px;
+            border: 2px solid #f48fb1;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            background-color: #e91e63;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c2185b;
+        }
+
+        #mensagem {
+            color: #ad1457;
+            font-size: 18px;
+            margin: 20px;
+        }
+
+        #contador {
+            font-size: 25px;
+            color: #c2185b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="caixa">
+
+        <h1 id="titulo">Meu Destino 💗</h1>
+
+        <input type="text" id="cidade" placeholder="Digite uma cidade">
+
+        <br>
+
+        <button id="botaoCidade" onclick="mostrarCidade()">
+            Mostrar cidade
+        </button>
+
+        <p id="mensagem"></p>
+
+        <button id="botaoDestaque" onclick="destacarMensagem()">
+            Destacar mensagem
+        </button>
+
+        <hr>
+
+        <h2 style="color: #c2185b;">Contador 🌷</h2>
+
+        <button id="botaoMenos" onclick="diminuir()">-</button>
+
+        <span id="contador">10</span>
+
+        <button id="botaoMais" onclick="aumentar()">+</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
